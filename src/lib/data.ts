@@ -8,7 +8,7 @@ export const profile = {
   leetcode: "https://leetcode.com/u/viscous-236/",
   location: "Jaipur, IN",
   summary:
-    "Full-stack and backend developer specializing in distributed systems, AI agents, and scalable backend architectures, with additional experience in smart contract development. Experienced in building production-grade microservices, RESTful APIs, multi-agent AI workflows, and RAG-based systems using Node.js, FastAPI, PostgreSQL, and modern web technologies. 2× hackathon winner.",
+    "Full-stack and backend developer specializing in distributed systems, AI agents, and scalable backend architectures, with additional experience in smart contract development. Experienced in building production-grade microservices and RESTful APIs using Node.js, FastAPI, and PostgreSQL, alongside multi-agent AI pipelines and RAG-based applications. 2× hackathon winner.",
   roles: [
     "Full-Stack Engineer",
     "Backend · Distributed Systems",
