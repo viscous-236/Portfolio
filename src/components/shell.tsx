@@ -74,9 +74,9 @@ export function Shell() {
               <br />
               backend: Node.js · FastAPI · PostgreSQL · Redis · Prisma
               <br />
-              ops: Docker · Terraform · K8s* · OpenTelemetry · Prometheus · Grafana
+              ops: Docker · Terraform · OpenTelemetry · Prometheus · Grafana · Jaeger · Nginx
               <br />
-              ai: LLMs · multi-agent pipelines · RAG · vector DBs
+              ai: LLMs · AI Agents · RAG · LangGraph · vector DBs
               <br />
               onchain: Uniswap v4 Hooks · Hardhat · Monad · DeFi
             </>
@@ -86,7 +86,7 @@ export function Shell() {
         return [
           out(
             <>
-              → Agentic Reconciliation Engine — distributed AI reconciliation platform
+              → CascadeOS — payment-aware construction delivery OS
               <br />
               → Ralph HQ — cross-chain MEV protection (~80% exposure cut)
               <br />
@@ -104,9 +104,9 @@ export function Shell() {
         return [
           out(
             <>
-              [Mar–May 2026] Full Stack Intern — SG IT Infotech
+              [Nov 2026 – now] Backend Intern — AI Lab 10x
               <br />
-              [Jul–Sep 2025] Uniswap Hook Incubator 6.0 — Uniswap Foundation
+              [Mar–May 2026] Full Stack Intern — SG IT Infotech
               <br />
               [May–Jul 2025] Research Intern, DeFi — LUSIP · LNMIIT
               <br />
@@ -145,7 +145,7 @@ export function Shell() {
         return [
           out(
             <>
-              2× hackathon winner · 230+ leetcode · 3+ production apps shipped
+              2× hackathon winner · 250+ leetcode · 3+ production apps shipped
               <br />
               full résumé: {a("/cv.pdf", "/cv.pdf")}
             </>
@@ -236,7 +236,7 @@ export function Shell() {
                 { label: "email", href: `mailto:${profile.email}`, display: profile.email },
                 { label: "github", href: profile.github, display: "@viscous-236" },
                 { label: "linkedin", href: profile.linkedin, display: "vaibhav-goyal" },
-                { label: "leetcode", href: profile.leetcode, display: "230+ solved" },
+                { label: "leetcode", href: profile.leetcode, display: "250+ solved" },
               ].map((c) => (
                 <li key={c.label}>
                   <p className="text-[10px] uppercase tracking-wider text-muted/50">{c.label}</p>

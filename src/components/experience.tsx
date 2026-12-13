@@ -79,6 +79,14 @@ function TraceChart() {
                     span #{String(i + 1).padStart(2, "0")}
                   </span>
                   <ul className="space-y-1.5 rounded-md border border-line bg-panel p-3">
+                    {tr.points.length === 0 && !tr.links?.length && (
+                      <li className="flex gap-2 text-xs leading-relaxed text-muted">
+                        <span style={{ color: tr.color }}>▸</span>
+                        <span>
+                          {tr.role} · {tr.period}
+                        </span>
+                      </li>
+                    )}
                     {tr.points.map((pt) => (
                       <li key={pt} className="flex gap-2 text-xs leading-relaxed text-muted">
                         <span style={{ color: tr.color }}>▸</span>
@@ -108,7 +116,7 @@ function TraceChart() {
         </div>
 
         <p className="reveal in-view mt-3 text-[10px] text-muted/40">
-          click a trace to expand · waterfall rendered jaeger-style · total span duration ≈ 22 mo
+          click a trace to expand · waterfall rendered jaeger-style · total span duration ≈ 27 mo
         </p>
       </div>
     </div>

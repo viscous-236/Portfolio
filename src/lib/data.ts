@@ -8,7 +8,7 @@ export const profile = {
   leetcode: "https://leetcode.com/u/viscous-236/",
   location: "Jaipur, IN",
   summary:
-    "Full-stack and backend developer focused on distributed systems and AI-powered apps — production microservices, multi-agent AI pipelines, RAG systems, and smart contracts. 2× hackathon winner.",
+    "Full-stack and backend developer specializing in distributed systems, AI agents, and scalable backend architectures, with additional experience in smart contract development. Experienced in building production-grade microservices, RESTful APIs, multi-agent AI workflows, and RAG-based systems using Node.js, FastAPI, PostgreSQL, and modern web technologies. 2× hackathon winner.",
   roles: [
     "Full-Stack Engineer",
     "Backend · Distributed Systems",
@@ -26,7 +26,7 @@ export const statusStrip = [
 
 export const heroStats = [
   { label: "hackathon wins", value: 2, suffix: "×", note: "LNMHACKS · FBI · NodeOps" },
-  { label: "leetcode solved", value: 230, suffix: "+", note: "dsa daily driver" },
+  { label: "leetcode solved", value: 250, suffix: "+", note: "dsa daily driver" },
   { label: "production apps", value: 3, suffix: "+", note: "shipped to clients" },
   { label: "technologies", value: 15, suffix: "+", note: "across the stack" },
 ];
@@ -34,13 +34,13 @@ export const heroStats = [
 export const skillPanels = [
   {
     id: "core.languages",
-    stat: "08",
+    stat: "09",
     spark: "0,14 8,10 16,12 24,6 32,9 40,4 48,7 56,2 64,5",
-    chips: ["C", "C++", "TypeScript", "JavaScript", "Python", "Solidity", "Bash", "HTML/CSS"],
+    chips: ["C", "C++", "JavaScript", "TypeScript", "Python", "Solidity", "HTML", "CSS", "Bash"],
   },
   {
     id: "runtimes.frameworks",
-    stat: "12+",
+    stat: "12",
     spark: "0,12 8,13 16,9 24,11 32,6 40,8 48,4 56,6 64,3",
     chips: [
       "React.js",
@@ -48,18 +48,18 @@ export const skillPanels = [
       "Node.js",
       "Express.js",
       "Fastify",
+      "MongoDB",
+      "REST APIs",
       "FastAPI",
       "React Native",
       "PostgreSQL",
       "Prisma",
       "Redis",
-      "MongoDB",
-      "REST APIs",
     ],
   },
   {
     id: "ops.observability",
-    stat: "12",
+    stat: "11",
     spark: "0,10 8,6 16,11 24,5 32,9 40,3 48,8 56,4 64,6",
     chips: [
       "Docker",
@@ -67,26 +67,33 @@ export const skillPanels = [
       "GitHub Actions",
       "CI/CD",
       "Terraform",
-      "Kubernetes*",
-      "Nginx",
-      "Linux",
       "OpenTelemetry",
       "Prometheus",
       "Grafana",
       "Jaeger",
+      "Nginx",
+      "Linux",
     ],
   },
   {
     id: "ai.systems",
-    stat: "04",
+    stat: "05",
     spark: "0,13 8,8 16,10 24,4 32,7 40,5 48,2 56,6 64,1",
-    chips: ["LLMs", "Multi-Agent Pipelines", "RAG", "Vector Databases"],
+    chips: ["LLMs", "AI Agents", "RAG", "LangGraph", "Vector Databases"],
   },
   {
     id: "onchain.contracts",
     stat: "07",
     spark: "0,11 8,7 16,13 24,9 32,4 40,10 48,5 56,8 64,3",
-    chips: ["Solidity", "Ethereum", "DeFi Protocols", "Uniswap v4 Hooks", "Hardhat", "Monad", "Web3"],
+    chips: [
+      "Smart Contracts (Solidity)",
+      "Ethereum",
+      "DeFi Protocols",
+      "Uniswap v4 Hooks",
+      "Web3",
+      "Hardhat",
+      "Monad",
+    ],
   },
 ];
 
@@ -105,37 +112,35 @@ export type Trace = {
 
 export const traces: Trace[] = [
   {
+    org: "AI Lab 10x",
+    role: "Backend Intern",
+    period: "Nov 2026 – Present",
+    left: 87.5,
+    width: 12.5,
+    color: "#4ade80",
+    duration: "ongoing",
+    ongoing: true,
+    points: [],
+  },
+  {
     org: "SG IT INFOTECH PVT. LTD.",
-    role: "Full Stack Intern · Remote",
+    role: "Internship - Full Stack · Remote",
     period: "Mar 2026 – May 2026",
-    left: 73.9,
-    width: 13.1,
+    left: 63.0,
+    width: 11.1,
     color: "#a7ecc3",
     duration: "3 mo",
     points: [
-      "Reduced page load time by ~35% via query optimization and caching across 3+ production full-stack apps (React, Node.js, PostgreSQL, Prisma)",
-      "Delivered 3+ client applications with secure auth, RESTful APIs, optimized schemas, and CI/CD deployment workflows",
-    ],
-  },
-  {
-    org: "Uniswap Hook Incubator 6.0",
-    role: "Cohort Member · Uniswap Foundation · Remote",
-    period: "Jul 2025 – Sep 2025",
-    left: 39.1,
-    width: 13.1,
-    color: "#4ade80",
-    duration: "3 mo",
-    points: [
-      "Selected for the Uniswap onchain developer program",
-      "Built custom Uniswap v4 Hooks in Solidity for advanced liquidity management and MEV protection",
+      "Reduced page load time by ~35% by optimizing database queries and implementing caching strategies across 3+ production-grade full-stack applications built with React.js, Node.js, PostgreSQL, and Prisma",
+      "Delivered 3+ production-grade full-stack applications to clients by implementing secure authentication, RESTful APIs, optimized database schemas, and CI/CD deployment workflows using React.js, Node.js, PostgreSQL, and Prisma",
     ],
   },
   {
     org: "LUSIP · LNMIIT",
-    role: "Research Intern — DeFi & Smart Contracts · Jaipur",
+    role: "Research Intern – DeFi & Smart Contracts · Jaipur, India",
     period: "May 2025 – Jul 2025",
-    left: 30.4,
-    width: 13.1,
+    left: 25.9,
+    width: 11.1,
     color: "#2fae6e",
     links: [
       {
@@ -145,13 +150,12 @@ export const traces: Trace[] = [
     ],
     duration: "3 mo",
     points: [
-      "Analyzed 10+ DeFi research papers on AMM design, liquidity provisioning, and protocol security",
-      "Produced a comparative study of flash loan attack vectors and mitigation strategies",
+      "Analyzed 10+ DeFi research papers on AMM design, liquidity provisioning, and protocol security, producing a comparative study of flash loan attack vectors and mitigation strategies",
     ],
   },
   {
     org: "Cipher · LNMIIT",
-    role: "Lead (prev. Member) — LNMHACKS · Jaipur",
+    role: "Lead (prev. Member) – LNMHACKS · Jaipur, India",
     period: "Oct 2024 – Present",
     left: 0,
     width: 97.5,
@@ -159,16 +163,15 @@ export const traces: Trace[] = [
     duration: "ongoing",
     ongoing: true,
     points: [
-      "Leading organization of LNMHACKS 9.0, the college flagship annual hackathon",
-      "Promoted to Lead in 2026 after 2 years running Web3 workshops and hackathon operations",
+      "Led organization of LNMHACKS 9.0, the college's flagship annual hackathon, after contributing for 2 years to Web3 workshops and hackathon operations and being promoted to Lead in 2026",
     ],
   },
 ];
 
 export const traceAxis = [
   { label: "Oct ’24", at: 0 },
-  { label: "Jan ’25", at: 13 },
-  { label: "Jan ’26", at: 65.2 },
+  { label: "Jan ’25", at: 11.1 },
+  { label: "Jan ’26", at: 55.6 },
   { label: "now", at: 100 },
 ];
 
@@ -187,19 +190,37 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "ralph-hq",
+    id: "cascade-os",
     index: "P·01",
+    name: "CascadeOS",
+    tagline: "Payment-Aware Construction Delivery OS",
+    status: "LIVE",
+    pulse: true,
+    color: "#7ee2a8",
+    metrics: [
+      "Linked project schedules to cash flow using a Kahn's algorithm dependency engine and PayPal Invoicing/Orders v2: an unpaid milestone invoice triggers a downstream cost calculation ($5,100 in the demo) and reroutes idle crews to ready tasks, while partial payments release only the $1,396 materials portion of a $4,500 invoice",
+      "Kept the LLM away from money movement with a 10-invariant fail-closed policy engine, SHA-256 fingerprint-bound approvals, and an append-only SQLite audit log, and used Channel3 price checks to block a 28.95% supplier markup, saving $564 in the demo",
+    ],
+    tech: ["LLMs", "PayPal API", "SQLite", "Policy Engine", "Channel3"],
+    links: [
+      { label: "live", href: "https://cascaseos.onrender.com/" },
+      { label: "github", href: "https://github.com/viscous-236/cascaseOS" },
+      { label: "demo", href: "https://www.youtube.com/watch?v=cwtKS8jz7tI" },
+    ],
+  },
+  {
+    id: "ralph-hq",
+    index: "P·02",
     name: "Ralph HQ",
-    tagline: "DeFi security infrastructure · verifiable TEE agents",
+    tagline: "Cross-Chain MEV Protection Network",
     status: "LIVE",
     pulse: true,
     color: "#4ade80",
     metrics: [
-      "Verifiable AI agents running inside TEEs defend DeFi liquidity against sandwich attacks, oracle manipulation, flash-loan exploits, front-running, JIT liquidity abuse, price impact manipulation, and cross-chain arbitrage",
-      "Continuously monitors cross-chain mempools, liquidity pools, and oracle prices — then autonomously executes defensive actions via Uniswap v4 Hooks",
-      "Security-as-a-Session: deposit once into a Yellow Network session, agents monitor continuously at 0.001 USDC per action off-chain — 1,000+ protection actions for under $1 and a single gas payment",
+      "Reduced simulated MEV exposure by ~80% by building a decentralized AI security network with TEE-based AI agents to detect sandwich attacks, oracle manipulation, and flash-loan exploits across 3+ chains",
+      "Achieved sub-100ms alert latency by engineering automated mitigation with Uniswap v4 Hooks while monitoring cross-chain mempools and liquidity pools in real time",
     ],
-    tech: ["AI Agents", "TEE", "Security", "Uniswap V4", "Yellow Network"],
+    tech: ["AI Agents", "TEE", "Security", "Uniswap V4"],
     links: [
       { label: "live", href: "https://ralph-hq.vercel.app/" },
       { label: "github", href: "https://github.com/viscous-236/Ralph_hq" },
@@ -207,10 +228,10 @@ export const projects: Project[] = [
   },
   {
     id: "agent-liquidity-network",
-    index: "P·02",
+    index: "P·03",
     name: "Agent Liquidity Network",
     tagline: "The decentralized protocol for agent-to-agent flash loans",
-    status: "NEW",
+    status: "LIVE",
     pulse: true,
     color: "#a7ecc3",
     metrics: [
@@ -225,51 +246,32 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "reconciliation-engine",
-    index: "P·03",
-    name: "Agentic Reconciliation Engine",
-    tagline: "Ledger-backed payment reconciliation · multi-agent architecture",
-    status: "DEPLOYING",
-    pulse: true,
-    color: "#7ee2a8",
-    metrics: [
-      "Building a ledger-backed payment reconciliation platform that investigates stuck and ambiguous transactions caused by distributed payment failures — maintaining consistency under retries, duplicate events, and partial failures",
-      "Safety-gated multi-agent architecture: agents gather evidence and propose cited resolutions but cannot modify the ledger or execute financial actions — deterministic execution is isolated behind human and policy approval with an append-only audit trail",
-      "Containerizing and migrating to Kubernetes with Docker, FastAPI, Node.js, PostgreSQL, and Next.js — implementing service discovery, NGINX Ingress, RBAC, NetworkPolicies, health probes, resource management, and local cluster testing",
-    ],
-    tech: ["FastAPI", "Node.js", "PostgreSQL", "Docker", "Kubernetes", "AI Agents"],
-    links: [
-      { label: "github", href: "https://github.com/viscous-236/agentic-reconciliation-engine" },
-    ],
-  },
-  {
     id: "dora-ai",
     index: "P·04",
     name: "DORA-AI",
-    tagline: "AI-powered DAO governance analysis · Chrome extension",
+    tagline: "DAO Governance Assistant · Chrome extension",
     status: "★ WINNER · FBI",
     color: "#2fae6e",
     metrics: [
-      "Universal Chrome extension delivering delegate-grade analysis of DAO governance proposals",
-      "Retrieval-Augmented Generation plus x402 micropayments produce risk-aware, evidence-backed vote recommendations — less cognitive load, better governance decisions",
+      "Improved recommendation accuracy by ~60% over keyword search by indexing and embedding 500+ governance forum posts into a vector database for semantic retrieval",
+      "Generated evidence-backed voting recommendations for governance discussions by building a Chrome extension powered by RAG and LLMs",
     ],
-    tech: ["AI/ML", "RAG", "DAO", "Chrome Ext"],
+    tech: ["AI/ML", "RAG", "Vector DB", "Chrome Ext"],
     links: [
-      { label: "demo", href: "https://youtu.be/4cCRjDbUzus" },
       { label: "github", href: "https://github.com/viscous-236/DORA-AI" },
+      { label: "demo", href: "https://youtu.be/4cCRjDbUzus" },
     ],
   },
   {
     id: "reflectra",
     index: "P·05",
     name: "Reflectra",
-    tagline: "Privacy-first AI emotional wellness companion",
+    tagline: "Privacy-First AI Emotional Wellness Companion",
     status: "OPERATIONAL",
     color: "#d2f5da",
     metrics: [
-      "React Native + FastAPI companion for journaling, voice capture, mood tracking, and personalized insights",
-      "5-agent architecture — Reflection · Pattern · Coach · Session · Burst",
-      "Key achievement: ~92% emotion-classification accuracy from the NLP sentiment analysis and speech-transcription pipeline",
+      "Achieved ~92% emotion-classification accuracy by developing an NLP-based sentiment analysis and speech-transcription pipeline with React Native and FastAPI",
+      "Built a 5-agent AI architecture comprising Reflection, Pattern, Coach, Session, and Burst agents to provide journaling, voice capture, mood tracking, and personalized insights",
     ],
     tech: ["React Native", "FastAPI", "AI Agents", "NLP"],
     links: [{ label: "github", href: "https://github.com/viscous-236/SilentSpiral" }],
@@ -278,14 +280,13 @@ export const projects: Project[] = [
     id: "trendtap",
     index: "P·06",
     name: "TrendTap",
-    tagline: "Social prediction app — predict viral, earn TREND",
+    tagline: "Social Prediction Market · Monad Testnet",
     status: "WINNER · NODEOPS",
     color: "#1f9455",
     metrics: [
-      "Mobile-first platform: watch videos, predict which content goes viral, and earn TREND tokens for accurate predictions",
-      "Built on Monad testnet with incentive flows for both predictors and creators",
+      "Built a social prediction platform on Monad Testnet with ERC-20 TREND token staking, designing 3 smart contracts for prediction markets, staking pools, and leaderboard rewards",
     ],
-    tech: ["Social", "Prediction Markets", "Monad", "Mobile-first"],
+    tech: ["Social", "Prediction Markets", "Monad", "Smart Contracts"],
     links: [{ label: "github", href: "https://github.com/viscous-236/Socify" }],
   },
 ];
